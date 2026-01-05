@@ -1,0 +1,7 @@
+[project]
+name = "mapyreduce"
+version = "0.1.0"
+description = "Small, testing library to implement MapReduce functions in python."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
